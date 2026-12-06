@@ -6,7 +6,7 @@
 <!-- ====================================================================== -->
 <url>
 <loc>https://habib-clean.com/</loc>
-<lastmod>2026-11-07</lastmod>
+<lastmod>2026-12-06</lastmod>
 <changefreq>daily</changefreq>
 <priority>1.0</priority>
 <video:video>
@@ -25,7 +25,7 @@
 <video:video>
 <video:thumbnail_loc>https://img.youtube.com/vi/B0eld3fTiwA/hqdefault.jpg</video:thumbnail_loc>
 <video:title>بروتوكول تسليم الفيلات والشقق بعد التشطيب | خدمات Habib Clean</video:title>
-<video:description>استعراض ماكينات HEPA لسحب غبار السيليكا وجلي الرخام الإيطالي وجدول أسعار 2026.</video:description>
+<video:description>استعراض ماكينات HEPA لسحب غبار السيليكا وجلي الرخام الإيطالي وجدول أسعار 2027.</video:description>
 <video:player_loc>https://www.youtube.com/embed/B0eld3fTiwA</video:player_loc>
 </video:video>
 <video:video>
@@ -76,6 +76,19 @@
 <!-- 3. أعمدة السيطرة على المركز الأول والـ Sitelinks -->
 <!-- ====================================================================== -->
 <url>
+<loc>https://habib-clean.com/blog/blog1-تنظيف-بعد-التشطيب.html</loc>
+<lastmod>2026-12-06</lastmod>
+<changefreq>daily</changefreq>
+<priority>0.99</priority>
+<video:video>
+<video:thumbnail_loc>https://img.youtube.com/vi/vLGKsoqvcMY/hqdefault.jpg</video:thumbnail_loc>
+<video:title>جودة تنفيذ وتسليم نظافة الفيلات بعد التشطيب | Habib Clean</video:title>
+<video:description>شاهد بالفيديو معايير التسليم الفندقي لنظافة الفلل والشقق بعد انتهاء أعمال المقاولات مع م. محمود السيد.</video:description>
+<video:player_loc>https://www.youtube.com/embed/vLGKsoqvcMY</video:player_loc>
+</video:video>
+</url>
+
+<url>
 <loc>https://habib-clean.com/blog/ultimate-guide-post-construction-cleaning-egypt.html</loc>
 <lastmod>2026-11-07</lastmod>
 <changefreq>daily</changefreq>
@@ -103,13 +116,13 @@
 
 <url>
 <loc>https://habib-clean.com/blog/blog41-best-home-cleaning-services-cairo.html</loc>
-<lastmod>2026-11-07</lastmod>
+<lastmod>2026-12-06</lastmod>
 <changefreq>daily</changefreq>
-<priority>0.98</priority>
+<priority>0.99</priority>
 <video:video>
 <video:thumbnail_loc>https://img.youtube.com/vi/9yEXzbuYdXo/hqdefault.jpg</video:thumbnail_loc>
 <video:title>أفضل شركة تنظيف منازل بالقاهرة | Best Home Cleaning Services Cairo</video:title>
-<video:description>باقات وأسعار لتنظيف الشقق والفيلات بعد التشطيب والتنظيف العميق بالبخار.</video:description>
+<video:description>باقات وأسعار 2027 لتنظيف الشقق والفيلات بعد التشطيب والتنظيف العميق بالبخار.</video:description>
 <video:player_loc>https://www.youtube.com/embed/9yEXzbuYdXo</video:player_loc>
 </video:video>
 </url>
@@ -130,6 +143,19 @@
 <video:title>الاحترافية في النظافة الفندقية وغسيل المفروشات بالبخار | Deep Cleaning Egypt</video:title>
 <video:description>بروتوكول التعقيم بالبخار الجاف 180 درجة وغسيل الكنب والسجاد في مكانه.</video:description>
 <video:player_loc>https://www.youtube.com/embed/_6U0VWvv8Xo</video:player_loc>
+</video:video>
+</url>
+
+<url>
+<loc>https://habib-clean.com/blog/blog13-جلي-وتلميع-الرخام-بالألماس.html</loc>
+<lastmod>2026-12-06</lastmod>
+<changefreq>daily</changefreq>
+<priority>0.98</priority>
+<video:video>
+<video:thumbnail_loc>https://img.youtube.com/vi/L2m468B-96c/hqdefault.jpg</video:thumbnail_loc>
+<video:title>التقنية الإيطالية لجلي وتلميع الرخام بالألماس والكريستال | Habib Clean</video:title>
+<video:description>مراحل جلي الرخام بالألماس المائي وتسوية الفواصل بالجولي الإيطالي والبلورة الإسبانية بأسعار 2027.</video:description>
+<video:player_loc>https://www.youtube.com/embed/L2m468B-96c</video:player_loc>
 </video:video>
 </url>
 
@@ -216,16 +242,10 @@
 <changefreq>weekly</changefreq>
 <priority>0.96</priority>
 </url>
+
 <!-- ====================================================================== -->
 <!-- 4. بقية المقالات المحدثة لتسريع الفهرسة (Updated Cluster Articles) -->
 <!-- ====================================================================== -->
-<url>
-<loc>https://habib-clean.com/blog/blog1-تنظيف-بعد-التشطيب.html</loc>
-<lastmod>2026-11-07</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.95</priority>
-</url>
-
 <url>
 <loc>https://habib-clean.com/blog/blog8-تنظيف-فيلات-التجمع-الخامس-للمغتربين.html</loc>
 <lastmod>2026-11-07</lastmod>
@@ -245,19 +265,6 @@
 <lastmod>2026-11-07</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.95</priority>
-</url>
-
-<url>
-<loc>https://habib-clean.com/blog/blog13-جلي-وتلميع-الرخام-بالألماس.html</loc>
-<lastmod>2026-11-07</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.95</priority>
-<video:video>
-<video:thumbnail_loc>https://img.youtube.com/vi/L2m468B-96c/hqdefault.jpg</video:thumbnail_loc>
-<video:title>التقنية الإيطالية لجلي وتلميع الرخام بالألماس والكريستال | Habib Clean</video:title>
-<video:description>مراحل جلي الرخام بالألماس المائي وتسوية الفواصل بالجولي الإيطالي والبلورة الإسبانية.</video:description>
-<video:player_loc>https://www.youtube.com/embed/L2m468B-96c</video:player_loc>
-</video:video>
 </url>
 
 <url>
