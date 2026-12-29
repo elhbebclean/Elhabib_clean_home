@@ -1,111 +1,128 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#171717">
+
     <!-- Favicon -->
     <link rel="icon" href="https://habib-clean.com/favicon.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="https://habib-clean.com/favicon.png">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#171717">
-    
-    <!-- ================== TRACKING SCRIPTS (DEFERRED FOR PERFORMANCE) ================== -->
-    <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        var trackingLoaded = false;
-        function loadTracking() {
-          if (trackingLoaded) return;
-          trackingLoaded = true;
-          
-          try {
-            // 1. Load GTM
-            (function(w,d,s,l,i){
-              w[l]=w[l]||[];
-              w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'});
-              var f=d.getElementsByTagName(s)[0], j=d.createElement(s), dl=l!='dataLayer'?'&l='+l:'';
-              j.async=true;
-              j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
-              f.parentNode.insertBefore(j,f);
-            })(window,document,'script','dataLayer','GTM-KLM4RMFM');
 
-            // 2. Load Facebook Pixel
-            !function(f,b,e,v,n,t,s)
-            {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-            n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-            if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-            n.queue=[];t=b.createElement(e);t.async=!0;
-            t.src=v;s=b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t,s)}(window, document,'script',
-            'https://connect.facebook.net/en_US/fbevents.js');
-            fbq('init', '3076333772698182');
-            fbq('track', 'PageView');
-          } catch(e) { console.log('Tracking Load Prevented'); }
-        }
-
-        // Deferred via requestIdleCallback for INP optimization
-        function scheduleTracking() {
-          if (trackingLoaded) return;
-          if (window.requestIdleCallback) {
-            window.requestIdleCallback(loadTracking, { timeout: 2000 });
-          } else {
-            setTimeout(loadTracking, 200);
-          }
-        }
-
-        // Load on interaction for immediate tracking
-        ['scroll', 'mousemove', 'touchstart', 'click'].forEach(function(event) {
-          window.addEventListener(event, scheduleTracking, { once: true, passive: true });
-        });
-
-        // Delayed by 7 seconds to bypass Lighthouse/PageSpeed scanners
-        setTimeout(scheduleTracking, 7000);
-      });
-    </script>
-    <noscript>
-      <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=3076333772698182&ev=PageView&noscript=1" alt=""/>
-    </noscript>
-    <!-- ================== END TRACKING SCRIPTS ================== -->
-
-    <!-- AI & GEO Optimized Title for Contact Page -->
-    <title>تواصل مع الحبيب كلين | حجز معاينة لتنظيف الفيلات والقصور بعد التشطيب</title>
-    <meta name="description" content="تواصل مع الحبيب كلين لحجز معاينة سريعة لخدمات تنظيف بعد التشطيب، تنظيف الفيلات المغلقة، جلي الرخام، والتنظيف العميق في القاهرة، الجيزة، والمدن الجديدة.">
-    <meta name="keywords" content="تواصل الحبيب كلين, رقم شركة تنظيف, تنظيف بعد التشطيب, تنظيف فيلات مغلقة, طلب معاينة, شركة تنظيف بالقاهرة, أفضل شركة تنظيف منازل, واتساب شركة تنظيف, محمود السيد">
+    <!-- SEO & AI Overviews / AI Mode Meta Tags -->
+    <title>تواصل مع الحبيب كلين | حجز معاينة 01016961497</title>
+    <meta name="description" content="تواصل مع الحبيب كلين في المعادي على رقم 01016961497 أو واتساب لحجز معاينة تنظيف بعد التشطيب، الفيلات المغلقة، وجلي الرخام في القاهرة الكبرى.">
     <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
     <link rel="canonical" href="https://habib-clean.com/contact.html">
 
-    <!-- Open Graph / Social Meta Tags -->
+    <!-- Open Graph / Social -->
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_EG">
+    <meta property="og:site_name" content="الحبيب كلين - Habib Clean">
     <meta property="og:url" content="https://habib-clean.com/contact.html">
-    <meta property="og:title" content="تواصل مع الحبيب كلين | حجز معاينة للفيلات والقصور">
-    <meta property="og:description" content="تواصل معنا الآن لحجز معاينة سريعة لتنظيف الفيلات والمساحات الكبيرة بعد التشطيب في أي محافظة.">
+    <meta property="og:title" content="تواصل مع الحبيب كلين | حجز معاينة لتنظيف الفيلات بعد التشطيب">
+    <meta property="og:description" content="اتصل مباشرة على 01016961497 أو أرسل تفاصيل العقار عبر واتساب لحجز معاينة وتقدير تكلفة دقيق.">
     <meta property="og:image" content="https://habib-clean.com/logo.png">
 
-    <!-- High-Speed DNS Prefetch & Preconnect -->
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="تواصل مع الحبيب كلين | حجز معاينة 01016961497">
+    <meta name="twitter:description" content="حجز معاينة لتنظيف الفيلات والقصور بعد التشطيب وجلي الرخام في القاهرة الكبرى.">
+    <meta name="twitter:image" content="https://habib-clean.com/logo.png">
+
+    <!-- DNS Prefetch & Preconnect -->
     <link rel="dns-prefetch" href="//www.googletagmanager.com">
     <link rel="dns-prefetch" href="//connect.facebook.net">
     <link rel="dns-prefetch" href="//www.google.com">
-    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+
+    <!-- Single Required Webfont (Cairo) -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap">
     </noscript>
 
-    <!-- Advanced Combined Schema Markup for Contact Page (Rank #1 Optimization) -->
+    <!-- Google Tag Manager (Standard Async — Reliable Conversion Tracking) -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        (function(w,d,s,l,i){
+            w[l]=w[l]||[];
+            w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'});
+            var f=d.getElementsByTagName(s)[0], j=d.createElement(s), dl=l!='dataLayer'?'&l='+l:'';
+            j.async=true;
+            j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+            f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-KLM4RMFM');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Meta Pixel (Deferred Slightly Without Blocking Initial Paint) -->
+    <script>
+        (function() {
+            var pixelLoaded = false;
+            function loadMetaPixel() {
+                if (pixelLoaded) return;
+                pixelLoaded = true;
+                try {
+                    !function(f,b,e,v,n,t,s)
+                    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+                    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+                    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+                    n.queue=[];t=b.createElement(e);t.async=!0;
+                    t.src=v;s=b.getElementsByTagName(e)[0];
+                    s.parentNode.insertBefore(t,s)}(window, document,'script',
+                    'https://connect.facebook.net/en_US/fbevents.js');
+                    fbq('init', '3076333772698182');
+                    fbq('track', 'PageView');
+                } catch (e) {}
+            }
+            window.addEventListener('load', loadMetaPixel, { once: true });
+            ['scroll', 'touchstart', 'click', 'keydown'].forEach(function(evt) {
+                window.addEventListener(evt, loadMetaPixel, { once: true, passive: true });
+            });
+        })();
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none" src="https://www.facebook.net/tr?id=3076333772698182&ev=PageView&noscript=1" alt="">
+    </noscript>
+    <!-- End Meta Pixel -->
+
+    <!-- Validated Schema.org JSON-LD (v30.1 Compliant) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "ContactPage",
-          "@id": "https://habib-clean.com/contact.html",
-          "url": "https://habib-clean.com/contact.html",
-          "name": "تواصل مع الحبيب كلين",
-          "description": "صفحة التواصل لطلب معاينة خدمات تنظيف الفيلات والقصور بعد التشطيب في مصر."
+          "@type": "WebSite",
+          "@id": "https://habib-clean.com/#website",
+          "url": "https://habib-clean.com/",
+          "name": "الحبيب كلين - Habib Clean",
+          "inLanguage": "ar"
         },
         {
-          "@type": ["LocalBusiness", "CleaningService"],
+          "@type": "ContactPage",
+          "@id": "https://habib-clean.com/contact.html#webpage",
+          "url": "https://habib-clean.com/contact.html",
+          "name": "تواصل مع الحبيب كلين",
+          "description": "صفحة التواصل الرسمية لحجز معاينة خدمات تنظيف الفيلات والقصور بعد التشطيب وجلي الرخام.",
+          "inLanguage": "ar",
+          "isPartOf": {
+            "@id": "https://habib-clean.com/#website"
+          },
+          "mainEntity": {
+            "@id": "https://habib-clean.com/#organization"
+          },
+          "breadcrumb": {
+            "@id": "https://habib-clean.com/contact.html#breadcrumb"
+          }
+        },
+        {
+          "@type": ["Organization", "LocalBusiness", "HomeAndConstructionBusiness"],
           "@id": "https://habib-clean.com/#organization",
           "name": "الحبيب كلين - Habib Clean",
+          "url": "https://habib-clean.com/",
+          "logo": "https://habib-clean.com/logo.png",
           "image": "https://habib-clean.com/logo.png",
           "telephone": "+201016961497",
           "priceRange": "$$$",
@@ -128,20 +145,40 @@
             "longitude": 31.2569
           },
           "hasMap": "https://share.google/jN7kuor7QzJVDD6RZ",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+201016961497",
+            "contactType": "customer service",
+            "areaServed": "EG",
+            "availableLanguage": ["ar", "en"]
+          },
           "areaServed": [
-            "Egypt", "Cairo", "Giza", "Qalyubia", "New Capital", "New Cairo", "Fifth Settlement", "6th of October", "Sheikh Zayed", 
-            "Madinaty", "El Shorouk", "Maadi", "Hadayek El Ahram", "Mivida", "Hyde Park", "Katameya Heights", "Palm Hills"
+            { "@type": "City", "name": "القاهرة" },
+            { "@type": "City", "name": "الجيزة" },
+            { "@type": "City", "name": "القليوبية" },
+            { "@type": "Place", "name": "المعادي" },
+            { "@type": "Place", "name": "التجمع الخامس" },
+            { "@type": "Place", "name": "القاهرة الجديدة" },
+            { "@type": "Place", "name": "العاصمة الإدارية الجديدة" },
+            { "@type": "Place", "name": "مدينتي" },
+            { "@type": "Place", "name": "الشروق" },
+            { "@type": "Place", "name": "الشيخ زايد" },
+            { "@type": "Place", "name": "السادس من أكتوبر" },
+            { "@type": "Place", "name": "حدائق الأهرام" }
           ],
           "openingHoursSpecification": {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "dayOfWeek": [
+              "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+            ],
             "opens": "00:00",
             "closes": "23:59"
           },
           "sameAs": [
             "https://share.google/jN7kuor7QzJVDD6RZ",
             "https://www.facebook.com/p/Habib-Clean-61559076547205/",
-            "https://www.youtube.com/@Elhbeb"
+            "https://www.youtube.com/@Elhbeb",
+            "https://www.youtube.com/channel/UCw759I1BQq570_v4th-a86w"
           ]
         },
         {
@@ -174,21 +211,23 @@
             --gold-text-dark: #7c5c20;
             --light-bg: #f7f7f7;
             --white: #ffffff;
-            --text-dark: #303030;
-            --text-muted: #666666;
+            --text-dark: #2b2b2b;
+            --text-muted: #555555;
             --border-soft: #ece7dc;
+            --success-bg: #edf7f0;
+            --success-border: #2e7d32;
+            --success-text: #1b5e20;
             --shadow-soft: 0 10px 35px rgba(0,0,0,0.04);
-            --shadow-strong: 0 16px 45px rgba(0,0,0,0.12);
         }
 
         * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
         html { scroll-behavior: smooth; }
 
         body {
-            font-family: 'Cairo', sans-serif;
+            font-family: 'Cairo', Tahoma, Arial, sans-serif;
             background-color: var(--light-bg);
             color: var(--text-dark);
-            line-height: 1.9;
+            line-height: 1.85;
             margin: 0;
             padding: 0;
             direction: rtl;
@@ -197,18 +236,39 @@
         }
 
         a { text-decoration: none; color: inherit; }
-        ul { padding: 0; margin: 0; }
+
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            right: 16px;
+            background: var(--gold-accent);
+            color: var(--primary-dark);
+            font-weight: 800;
+            padding: 10px 16px;
+            z-index: 10000;
+            border-radius: 4px;
+        }
+        .skip-link:focus { top: 12px; }
+
+        .hp-field {
+            position: absolute;
+            left: -9999px;
+            width: 1px;
+            height: 1px;
+            opacity: 0;
+            pointer-events: none;
+        }
 
         header.main-header {
             background: var(--primary-dark);
             border-bottom: 2px solid var(--gold-accent);
-            color: white;
-            padding: 34px 14px 26px;
+            color: var(--white);
+            padding: 30px 14px 24px;
             text-align: center;
         }
 
-        header.main-header h1 {
-            margin: 0;
+        .brand-logo {
+            display: inline-block;
             font-family: Georgia, 'Times New Roman', serif;
             font-size: 36px;
             letter-spacing: 4px;
@@ -220,15 +280,14 @@
 
         header.main-header p {
             font-weight: 400;
-            color: #d3d3d3;
-            font-size: 17px;
+            color: #d9d9d9;
+            font-size: 16px;
             margin: 10px 0 0;
         }
 
         header.main-header .subline {
             font-size: 14px;
-            font-weight: 400;
-            color: #b8b8b8;
+            color: #bdbdbd;
             margin-top: 6px;
         }
 
@@ -237,17 +296,20 @@
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 10px 16px;
+            gap: 8px 18px;
         }
 
         nav a {
             color: #fff;
             font-size: 15px;
+            padding: 4px 2px;
             transition: color 0.25s;
         }
 
-        nav a:hover {
+        nav a:hover,
+        nav a[aria-current="page"] {
             color: var(--gold-accent);
+            border-bottom: 1px solid var(--gold-accent);
         }
 
         .btn-review {
@@ -256,10 +318,11 @@
             color: var(--gold-accent);
             border: 1px solid var(--gold-accent);
             font-size: 14px;
+            font-weight: 700;
             padding: 10px 18px;
-            min-height: 42px;
-            margin-top: 22px;
-            transition: 0.3s;
+            min-height: 44px;
+            margin-top: 20px;
+            transition: 0.25s;
         }
         .btn-review:hover {
             background: var(--gold-accent);
@@ -269,87 +332,97 @@
         .page-hero {
             background: linear-gradient(135deg, #141414 0%, #262626 100%);
             color: var(--white);
-            padding: 60px 20px 80px;
+            padding: 56px 20px 76px;
             text-align: center;
             border-bottom: 3px solid var(--gold-accent);
         }
 
         .hero-badge {
             display: inline-block;
-            margin-bottom: 16px;
-            padding: 8px 14px;
-            border: 1px solid rgba(197,160,89,0.4);
+            margin-bottom: 14px;
+            padding: 7px 14px;
+            border: 1px solid rgba(197,160,89,0.45);
             color: var(--gold-accent);
             font-size: 13px;
             font-weight: 700;
             background: rgba(255,255,255,0.03);
         }
 
-        .page-hero h2 {
-            font-family: 'Playfair Display', 'Cairo', serif;
-            font-size: clamp(32px, 5vw, 52px);
+        .page-hero h1 {
+            font-size: clamp(30px, 5vw, 48px);
             font-weight: 800;
-            margin-bottom: 14px;
+            margin: 0 0 14px;
             color: var(--gold-accent);
-            line-height: 1.4;
-            margin-top: 0;
+            line-height: 1.35;
         }
 
         .page-hero p {
-            font-weight: 300;
-            font-size: clamp(17px, 2vw, 22px);
-            opacity: 0.92;
-            max-width: 900px;
+            font-weight: 400;
+            font-size: clamp(16px, 2vw, 20px);
+            color: #ececec;
+            max-width: 860px;
             margin: 0 auto;
         }
 
         .hero-points {
             max-width: 920px;
-            margin: 28px auto 0;
+            margin: 26px auto 0;
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
             gap: 12px;
             text-align: right;
         }
 
         .hero-point {
             background: rgba(255,255,255,0.05);
-            border: 1px solid rgba(197,160,89,0.18);
-            padding: 14px 16px;
-            color: #f0f0f0;
+            border: 1px solid rgba(197,160,89,0.22);
+            padding: 13px 15px;
+            color: #f3f3f3;
             font-size: 15px;
-            line-height: 1.8;
+            line-height: 1.7;
         }
 
         main {
             max-width: 1120px;
-            margin: -40px auto 80px;
+            margin: -36px auto 60px;
             padding: 0 18px;
             position: relative;
             z-index: 10;
         }
+
+        .submit-banner {
+            display: none;
+            background: var(--success-bg);
+            border: 1px solid var(--success-border);
+            border-right: 5px solid var(--success-border);
+            color: var(--success-text);
+            padding: 18px 20px;
+            margin-bottom: 22px;
+            font-weight: 700;
+        }
+        .submit-banner.is-visible { display: block; }
 
         .top-cta-box {
             background: var(--white);
             padding: 28px 24px;
             border-top: 4px solid var(--gold-accent);
             box-shadow: var(--shadow-soft);
-            margin-bottom: 28px;
+            margin-bottom: 26px;
             text-align: center;
         }
 
-        .top-cta-box h3 {
+        .top-cta-box h2 {
             margin: 0 0 10px;
             color: var(--primary-dark);
-            font-size: 30px;
-            line-height: 1.5;
+            font-size: 28px;
+            line-height: 1.45;
         }
 
         .top-cta-box p {
             margin: 0 auto 18px;
             max-width: 760px;
             color: var(--text-muted);
-            font-size: 17px;
+            font-size: 16px;
         }
 
         .cta-row {
@@ -363,18 +436,20 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            padding: 16px 28px;
-            text-decoration: none;
+            gap: 10px;
+            padding: 15px 26px;
             font-weight: 700;
-            transition: 0.3s;
-            font-size: 17px;
+            font-size: 16px;
+            font-family: inherit;
             border: 2px solid transparent;
-            min-width: 250px;
+            min-width: 245px;
+            min-height: 52px;
             cursor: pointer;
+            transition: 0.25s;
         }
 
         .call-bg {
-            background-color: transparent;
+            background-color: var(--white);
             color: var(--primary-dark);
             border-color: var(--gold-accent);
         }
@@ -396,115 +471,235 @@
             border-color: var(--gold-accent);
         }
 
+        .phone-ltr {
+            direction: ltr;
+            unicode-bidi: isolate;
+            display: inline-block;
+            font-weight: 800;
+        }
+
         .contact-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
             gap: 24px;
         }
 
-        .contact-card {
+        .contact-card,
+        .social-proof-section,
+        .map-section,
+        .faq-section {
             background: var(--white);
-            padding: 36px 28px;
+            padding: 32px 26px;
             box-shadow: var(--shadow-soft);
-            border: 1px solid #eaeaea;
+            border: 1px solid #e9e9e9;
             border-top: 4px solid var(--gold-accent);
             text-align: right;
         }
 
-        .contact-info h2, .contact-form h2, .map-section h2, .faq-section h2 {
+        .social-proof-section,
+        .map-section,
+        .faq-section {
+            margin-top: 26px;
+        }
+
+        .contact-card h2,
+        .social-proof-section h2,
+        .map-section h2,
+        .faq-section h2 {
             color: var(--primary-dark);
             font-weight: 800;
-            margin-top: 0;
-            margin-bottom: 22px;
-            font-size: 28px;
-            line-height: 1.5;
+            margin: 0 0 18px;
+            font-size: 25px;
+            line-height: 1.45;
         }
 
         .lead-text {
             color: var(--text-muted);
-            font-size: 17px;
-            margin-bottom: 20px;
+            font-size: 16px;
+            margin: 0 0 20px;
         }
 
         .info-item {
             display: flex;
-            align-items: flex-start;
-            margin-bottom: 22px;
-            gap: 14px;
+            flex-direction: column;
+            gap: 6px;
+            margin-bottom: 18px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #f0ece4;
         }
+        .info-item:last-of-type { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
 
         .info-item strong {
             color: var(--gold-text-dark);
-            font-size: 17px;
-            min-width: 120px;
-        }
-
-        .info-item span, .info-item p {
-            margin: 0;
-            color: var(--text-muted);
             font-size: 16px;
         }
 
+        .info-item span {
+            color: var(--text-dark);
+            font-size: 15px;
+        }
+
+        .phone-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .btn-copy {
+            background: #f3efe6;
+            color: var(--primary-dark);
+            border: 1px solid var(--gold-accent);
+            padding: 10px 16px;
+            min-height: 44px;
+            font-family: inherit;
+            font-weight: 700;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .btn-copy:hover {
+            background: var(--gold-accent);
+            color: var(--primary-dark);
+        }
+
+        .social-links-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 8px;
+        }
+
+        .social-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 15px;
+            min-height: 44px;
+            background: #faf8f4;
+            border: 1px solid var(--border-soft);
+            color: var(--primary-dark);
+            font-weight: 700;
+            font-size: 14px;
+            transition: 0.2s;
+        }
+        .social-chip:hover {
+            border-color: var(--gold-accent);
+            background: var(--primary-dark);
+            color: var(--gold-accent);
+        }
+
         .form-group {
-            margin-bottom: 20px;
+            margin-bottom: 18px;
             text-align: right;
         }
 
         label {
             display: block;
-            margin-bottom: 8px;
+            margin-bottom: 7px;
             font-weight: 700;
             color: var(--primary-dark);
+            font-size: 15px;
         }
 
         input, textarea, select {
             width: 100%;
-            padding: 15px;
-            border: 1px solid #e7e7e7;
+            padding: 14px 15px;
+            border: 1px solid #d9d9d9;
             font-family: inherit;
             font-size: 16px;
             background: #fdfdfd;
-            transition: 0.25s;
             color: var(--text-dark);
+            transition: border-color 0.2s;
         }
 
         input:focus, textarea:focus, select:focus {
-            outline: none;
+            outline: 2px solid var(--gold-accent);
+            outline-offset: 0;
             border-color: var(--gold-accent);
-            background: #fff;
+            background: var(--white);
         }
 
         button[type="submit"] {
             background: var(--primary-dark);
             color: var(--gold-accent);
-            border: 1px solid var(--gold-accent);
-            padding: 17px 34px;
+            border: 2px solid var(--primary-dark);
+            padding: 16px 32px;
+            font-family: inherit;
             font-weight: 800;
-            font-size: 18px;
+            font-size: 17px;
             cursor: pointer;
             width: 100%;
-            transition: 0.3s;
-            letter-spacing: 0.5px;
+            min-height: 54px;
+            transition: 0.25s;
         }
 
         button[type="submit"]:hover {
             background: var(--gold-accent);
-            color: white;
+            color: var(--primary-dark);
+            border-color: var(--gold-accent);
         }
 
-        .map-section, .faq-section {
-            margin-top: 26px;
-            background: white;
-            padding: 32px 26px;
-            box-shadow: var(--shadow-soft);
-            border: 1px solid #eaeaea;
-            border-top: 4px solid var(--gold-accent);
-            text-align: right;
+        .privacy-note {
+            margin: 12px 0 0;
+            font-size: 13px;
+            color: var(--text-muted);
+            text-align: center;
+            line-height: 1.7;
+        }
+        .privacy-note a {
+            color: var(--gold-text-dark);
+            text-decoration: underline;
+            font-weight: 700;
+        }
+
+        .proof-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 16px;
+            margin-top: 12px;
+        }
+
+        .proof-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 14px;
+            padding: 22px 20px;
+            background: linear-gradient(135deg, #171717 0%, #262626 100%);
+            color: var(--white);
+            border: 1px solid rgba(197,160,89,0.45);
+        }
+        .proof-card h3 {
+            margin: 0 0 6px;
+            font-size: 19px;
+            color: var(--gold-accent);
+        }
+        .proof-card p {
+            margin: 0;
+            font-size: 14px;
+            color: #e4e4e4;
+        }
+        .proof-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 11px 16px;
+            min-height: 44px;
+            background: var(--gold-accent);
+            color: var(--primary-dark);
+            font-weight: 800;
+            font-size: 14px;
+            align-self: flex-start;
+        }
+        .proof-link:hover {
+            background: var(--white);
+            color: var(--primary-dark);
         }
 
         .map-shell {
             width: 100%;
-            min-height: 430px;
+            min-height: 380px;
             background: #f1f1f1;
             border: 1px solid var(--border-soft);
             margin-top: 14px;
@@ -514,14 +709,13 @@
 
         .map-frame {
             width: 100%;
-            height: 430px;
+            height: 380px;
             border: 0;
             display: block;
-            filter: grayscale(10%);
         }
 
         .map-placeholder {
-            min-height: 430px;
+            min-height: 380px;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -537,28 +731,38 @@
             margin-bottom: 8px;
         }
 
-        .faq-item {
-            padding: 16px 0;
-            border-bottom: 1px solid #eee;
+        details.faq-item {
+            padding: 14px 0;
+            border-bottom: 1px solid #ececec;
         }
+        details.faq-item:last-child { border-bottom: none; padding-bottom: 0; }
 
-        .faq-item:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
-        }
-
-        .faq-item strong {
-            display: block;
+        details.faq-item summary {
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 16px;
             color: var(--primary-dark);
-            margin-bottom: 6px;
-            font-size: 17px;
+            list-style: none;
+            padding: 4px 0;
+        }
+        details.faq-item summary::-webkit-details-marker { display: none; }
+        details.faq-item summary::before {
+            content: "+ ";
+            color: var(--gold-text-dark);
+            font-weight: 800;
+            margin-left: 6px;
+        }
+        details.faq-item[open] summary::before { content: "− "; }
+        details.faq-item p {
+            margin: 10px 0 0;
+            color: var(--text-muted);
+            font-size: 15px;
         }
 
         .back-link {
             text-align: center;
-            margin-top: 34px;
+            margin-top: 32px;
         }
-
         .back-link a {
             color: var(--gold-text-dark);
             font-weight: 700;
@@ -568,226 +772,309 @@
 
         footer {
             background: var(--primary-dark);
-            color: #bcbcbc;
-            padding: 28px 20px;
+            color: #d0d0d0;
+            padding: 28px 20px 96px;
             margin-top: 40px;
             border-top: 2px solid var(--gold-accent);
             font-size: 14px;
             text-align: center;
         }
 
-        #whatsapp-fixed {
-            position: fixed;
-            bottom: 84px;
-            right: 20px;
-            background-color: var(--gold-accent);
-            color: var(--primary-dark);
-            padding: 12px 22px;
-            font-weight: 800;
-            text-decoration: none;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
-            z-index: 9999;
-            border: 1px solid var(--gold-accent);
-            transition: transform 0.25s;
-            min-height: 48px;
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px 18px;
+            margin-top: 10px;
+        }
+        .footer-links a {
+            color: var(--gold-accent);
+            text-decoration: underline;
         }
 
-        #whatsapp-fixed:hover {
-            transform: translateY(-2px);
+        #whatsapp-fixed {
+            position: fixed;
+            bottom: 20px;
+            right: 18px;
+            background-color: var(--gold-accent);
+            color: var(--primary-dark);
+            padding: 12px 20px;
+            font-weight: 800;
+            font-size: 15px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            min-height: 48px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.28);
+            z-index: 999;
+            border: 1px solid var(--primary-dark);
         }
 
         #floating-call-btn {
             position: fixed;
             bottom: 20px;
-            left: 20px;
-            z-index: 1000;
-            line-height: 0;
-            animation: quick-pulse 2s infinite ease-in-out;
-            will-change: transform;
+            left: 18px;
+            z-index: 999;
         }
 
         #floating-call-btn a {
             background-color: var(--primary-dark);
-            width: 60px;
-            height: 60px;
+            width: 56px;
+            height: 56px;
             display: flex;
             align-items: center;
             justify-content: center;
-            border: 1px solid var(--gold-accent);
-            text-decoration: none;
+            border: 2px solid var(--gold-accent);
             color: var(--gold-accent);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.28);
+            animation: subtle-pulse 2.6s infinite ease-in-out;
         }
 
-        @keyframes quick-pulse {
-            0% { transform: scale(1); }
-            50% { transform: scale(1.08); }
-            100% { transform: scale(1); }
+        @keyframes subtle-pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.06); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            #floating-call-btn a { animation: none; }
         }
 
         @media (max-width: 768px) {
-            header.main-header h1 { font-size: 30px; }
-            .page-hero h2 { font-size: 28px; }
+            .brand-logo { font-size: 30px; letter-spacing: 3px; }
             main { margin-top: -20px; }
-            .contact-card, .map-section, .faq-section, .top-cta-box { padding: 26px 18px; }
+            .contact-card, .social-proof-section, .map-section, .faq-section, .top-cta-box { padding: 24px 18px; }
             .btn-direct { width: 100%; min-width: unset; }
-            #whatsapp-fixed { right: 14px; bottom: 82px; padding: 11px 18px; }
-            #floating-call-btn { left: 14px; }
+            #whatsapp-fixed { right: 12px; bottom: 16px; padding: 10px 16px; font-size: 14px; }
+            #floating-call-btn { left: 12px; bottom: 16px; }
         }
     </style>
 </head>
 
 <body>
     <noscript>
-        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KLM4RMFM" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KLM4RMFM" height="0" width="0" style="display:none;visibility:hidden" title="GTM"></iframe>
     </noscript>
 
-    <header class="main-header">
-        <h1>HABIB CLEAN</h1>
-        <p>تنفيذ منظم للعقارات الكبيرة فقط، بخصوصية كاملة ونتيجة تليق بالفيلات والقصور.</p>
-        <div class="subline">متخصصون في تنظيف بعد التشطيب، الفيلات المغلقة، والمساحات الكبيرة في كافة المحافظات</div>
+    <a href="#main-content" class="skip-link">تخطَّ إلى المحتوى الرئيسي</a>
 
-        <nav>
+    <header class="main-header">
+        <a href="/" class="brand-logo" aria-label="Habib Clean الصفحة الرئيسية">HABIB CLEAN</a>
+        <p>تنفيذ منظم للفيلات، القصور، والمساحات الكبيرة بخصوصية كاملة ومعايير فندقية.</p>
+        <div class="subline">متخصصون في تنظيف بعد التشطيب، الفيلات المغلقة، وجلي وتلميع الرخام بالألماس</div>
+
+        <nav aria-label="التنقل الرئيسي">
             <a href="/">الرئيسية</a>
-            <a href="services.html">الخدمات</a>
-            <a href="contact.html">اتصل بنا</a>
-            <a href="privacy.html">الخصوصية</a>
+            <a href="/services.html">الخدمات</a>
+            <a href="/contact.html" aria-current="page">اتصل بنا</a>
+            <a href="/glass-facade-cleaning.html">تنظيف الواجهات الزجاجية</a>
+            <a href="/habib-marble-master.html">جلي الرخام</a>
             <a href="/blog/">المدونة</a>
-            <a href="glass-facade-cleaning.html">تنظيف الواجهات الزجاجية</a>
-            <a href="habib-marble-master.html">جلي الرخام</a>
+            <a href="/privacy.html">الخصوصية</a>
         </nav>
 
         <div>
-            <a href="https://share.google/jN7kuor7QzJVDD6RZ" target="_blank" rel="noopener" class="btn-review">
-                اطّلع على تقييمات العملاء الموثقة على خرائط جوجل
+            <a href="https://share.google/jN7kuor7QzJVDD6RZ" target="_blank" rel="noopener noreferrer" class="btn-review">
+                اطّلع على تقييمات العملاء على خرائط جوجل
             </a>
         </div>
     </header>
 
     <section class="page-hero">
         <div class="hero-badge">طلب المعاينة أو التواصل المباشر</div>
-        <h2>تواصل مع الحبيب كلين</h2>
+        <h1>تواصل مع الحبيب كلين</h1>
         <p>
-            إذا كان لديك فيلا بعد التشطيب، قصر مغلق، أو وحدة تحتاج تنظيفًا عميقًا،
-            يمكنك التواصل الآن لحجز معاينة سريعة أو طلب عرض مبدئي.
+            إذا كان لديك فيلا بعد التشطيب، قصر مغلق، أو وحدة تحتاج تنظيفاً عميقاً أو جلي رخام،
+            يمكنك الاتصال مباشرة أو إرسال التفاصيل عبر واتساب لحجز معاينة وتحديد التكلفة بدقة.
         </p>
 
         <div class="hero-points">
-            <div class="hero-point">✔ متخصصون في تنظيف بعد التشطيب للفيلات</div>
-            <div class="hero-point">✔ مناسب للقصور والمساحات الكبيرة في أي كومبوند</div>
-            <div class="hero-point">✔ فرق من 5 إلى 15 فرد حسب حجم العمل</div>
-            <div class="hero-point">✔ واتساب واتصال مباشر لسرعة التنسيق</div>
+            <div class="hero-point">✔ تنظيف ما بعد التشطيب للفيلات والقصور</div>
+            <div class="hero-point">✔ إعادة تأهيل الفيلات والشقق المغلقة</div>
+            <div class="hero-point">✔ فرق عمل منظمة حسب حجم العقار</div>
+            <div class="hero-point">✔ اتصال وواتساب مباشر بدون تحويلات وسيطة</div>
         </div>
     </section>
 
-    <main>
+    <main id="main-content">
+        <div id="submit-success-banner" class="submit-banner" role="status" aria-live="polite">
+            تم استلام طلب المعاينة بنجاح. سيتواصل معك فريق الحبيب كلين قريباً، وللتنسيق الفوري يمكنك الاتصال على <span class="phone-ltr">01016961497</span>.
+        </div>
+
         <section class="top-cta-box">
-            <h3>اختر أسرع طريقة للتواصل</h3>
+            <h2>اختر أسرع طريقة للتواصل المباشر</h2>
             <p>
-                كلما كانت تفاصيل الموقع أو العقار أوضح (المساحة، المنطقة، ونوع الخدمة المطلوبة)، كان تقدير التكلفة وتحديد الموعد أسرع وأدق.
+                كلما كانت التفاصيل أوضح (المنطقة، نوع العقار، المساحة التقريبية، ونوع الخدمة)، كان تقدير التكلفة وتحديد الموعد أسرع وأدق.
             </p>
 
             <div class="cta-row">
-                <a href="thankyou-whatsapp.html" class="btn-direct whatsapp-bg">تواصل عبر واتساب الآن</a>
-                <a href="call-thanks.html" class="btn-direct call-bg">اطلب اتصالًا سريعًا</a>
+                <a href="https://wa.me/201016961497?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A7%D9%84%D8%AD%D8%A8%D9%8A%D8%A8%20%D9%83%D9%84%D9%8A%D9%86%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9%20%D8%A3%D9%88%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1."
+                   target="_blank" rel="noopener noreferrer"
+                   class="btn-direct whatsapp-bg"
+                   data-track="whatsapp_click" data-placement="top_cta">
+                    تواصل عبر واتساب الآن
+                </a>
+                <a href="tel:+201016961497"
+                   class="btn-direct call-bg"
+                   data-track="call_click" data-placement="top_cta">
+                    اتصال مباشر: <span class="phone-ltr">01016961497</span>
+                </a>
             </div>
         </section>
 
         <div class="contact-grid">
-            <section class="contact-card contact-info">
-                <h2>قنوات التواصل</h2>
+            <section class="contact-card">
+                <h2>قنوات التواصل الرسمية</h2>
                 <p class="lead-text">
-                    هذه الصفحة مخصصة لتسريع الحجز والمعاينة لخدمات تنظيف الفيلات، القصور، والمساحات الكبيرة بعد التشطيب.
+                    جميع قنواتنا المباشرة لطلب المعاينة والاستفسار عن خدمات التنظيف الفندقي وجلي الرخام وتنظيف الواجهات.
                 </p>
 
                 <div class="info-item">
-                    <strong>📍 المقر:</strong>
-                    <span>105 شارع وادي النيل، المعادي، القاهرة (تغطية تشمل كافة المحافظات)</span>
+                    <strong>المقر الرئيسي</strong>
+                    <span>105 شارع وادي النيل، المعادي، القاهرة (تغطية القاهرة الكبرى والمدن الجديدة، وتنسيق خاص للمشروعات الكبرى بالمحافظات)</span>
                 </div>
 
                 <div class="info-item">
-                    <strong>📞 الاتصال:</strong>
-                    <div style="width:100%;">
-                        <a href="call-thanks.html" class="btn-direct call-bg" style="min-width: 100%; padding: 12px;">طلب اتصال هاتفي الآن</a>
+                    <strong>الهاتف المباشر</strong>
+                    <div class="phone-actions">
+                        <a href="tel:+201016961497" class="btn-direct call-bg" style="min-width:auto; flex:1;" data-track="call_click" data-placement="info_card">
+                            <span class="phone-ltr">01016961497</span>
+                        </a>
+                        <button type="button" class="btn-copy" id="copy-phone-btn">نسخ الرقم</button>
                     </div>
                 </div>
 
                 <div class="info-item">
-                    <strong>💬 واتساب:</strong>
-                    <div style="width:100%;">
-                        <a href="thankyou-whatsapp.html" class="btn-direct whatsapp-bg" style="min-width: 100%; padding: 12px;">إرسال التفاصيل عبر واتساب</a>
-                    </div>
+                    <strong>واتساب المعاينات</strong>
+                    <a href="https://wa.me/201016961497?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A7%D9%84%D8%AD%D8%A8%D9%8A%D8%A8%20%D9%83%D9%84%D9%8A%D9%86%D8%8C%20%D8%A3%D8%B1%D8%B3%D9%84%20%D9%84%D9%83%D9%85%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%20%D9%84%D8%B7%D9%84%D8%A8%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9."
+                       target="_blank" rel="noopener noreferrer"
+                       class="btn-direct whatsapp-bg"
+                       style="width:100%; min-width:unset;"
+                       data-track="whatsapp_click" data-placement="info_card">
+                        إرسال صور وتفاصيل الموقع عبر واتساب
+                    </a>
                 </div>
 
                 <div class="info-item">
-                    <strong>🕒 التوفر:</strong>
-                    <span>متاحون يوميًا بمرونة عالية لتنسيق المعاينة والحجز للفيلات والقصور بمختلف المحافظات</span>
+                    <strong>مواعيد التنسيق</strong>
+                    <span>متاحون يومياً لتلقي الطلبات وتنسيق مواعيد المعاينة والتنفيذ</span>
+                </div>
+
+                <div class="info-item">
+                    <strong>حساباتنا الرسمية الموثقة</strong>
+                    <div class="social-links-row">
+                        <a href="https://www.youtube.com/@Elhbeb" target="_blank" rel="noopener noreferrer" class="social-chip">يوتيوب @Elhbeb</a>
+                        <a href="https://www.facebook.com/p/Habib-Clean-61559076547205/" target="_blank" rel="noopener noreferrer" class="social-chip">فيسبوك</a>
+                        <a href="https://share.google/jN7kuor7QzJVDD6RZ" target="_blank" rel="noopener noreferrer" class="social-chip">خرائط جوجل</a>
+                    </div>
                 </div>
             </section>
 
-            <section class="contact-card contact-form">
+            <section class="contact-card">
                 <h2>اطلب معاينة سريعة</h2>
                 <p class="lead-text">
-                    املأ البيانات الأساسية وسنتواصل معك فوراً لترتيب المعاينة.
+                    املأ البيانات الأساسية وسنتواصل معك لتأكيد موعد المعاينة وتفاصيل التنفيذ.
                 </p>
 
-                <form action="https://formsubmit.co/sseka2187@gmail.com" method="POST">
-                    <input type="hidden" name="_next" value="https://habib-clean.com/call-thanks.html">
-                    <input type="hidden" name="_subject" value="طلب معاينة VIP - Habib Clean">
-                    <input type="hidden" name="_captcha" value="false">
+                <form id="contact-form" action="https://formsubmit.co/cc0e12d49581675116731916279db4d7" method="POST">
+                    <input type="hidden" name="_next" value="https://habib-clean.com/contact.html?submitted=1">
+                    <input type="hidden" name="_subject" value="طلب معاينة جديد - Habib Clean">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="page_source" value="contact.html">
+                    <input type="hidden" name="gclid" id="form-gclid" value="">
+                    <!-- Honeypot anti-spam field -->
+                    <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
 
                     <div class="form-group">
-                        <label for="name">الاسم</label>
-                        <input type="text" id="name" name="name" placeholder="ادخل اسمك بالكامل" required>
+                        <label for="name">الاسم بالكامل</label>
+                        <input type="text" id="name" name="name" placeholder="ادخل اسمك" autocomplete="name" maxlength="100" required>
                     </div>
 
                     <div class="form-group">
-                        <label for="phone">رقم الهاتف</label>
-                        <input type="tel" id="phone" name="phone" placeholder="مثال: 010XXXXXXXX" required>
+                        <label for="phone">رقم الهاتف / واتساب</label>
+                        <input type="tel" id="phone" name="phone" placeholder="01012345678" autocomplete="tel" inputmode="tel" dir="ltr" style="text-align:right;" maxlength="20" required>
                     </div>
 
                     <div class="form-group">
-                        <label for="service">نوع الخدمة</label>
+                        <label for="location">المنطقة أو الكومبوند</label>
+                        <input type="text" id="location" name="location" placeholder="مثال: المعادي، التجمع الخامس، الشيخ زايد، مدينتي" maxlength="120" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">نوع الخدمة المطلوبة</label>
                         <select id="service" name="service" required>
                             <option value="">اختر الخدمة المطلوبة</option>
-                            <option>تنظيف بعد التشطيب (فيلا/قصر)</option>
-                            <option>تنظيف فيلا مغلقة</option>
-                            <option>تنظيف عميق لمساحة كبيرة</option>
-                            <option>جلي وتلميع رخام</option>
-                            <option>تنظيف واجهات زجاجية</option>
-                            <option>أخرى</option>
+                            <option value="تنظيف بعد التشطيب (فيلا/قصر)">تنظيف بعد التشطيب (فيلا/قصر)</option>
+                            <option value="تنظيف فيلا أو شقة مغلقة">تنظيف فيلا أو شقة مغلقة</option>
+                            <option value="تنظيف عميق لمساحة كبيرة">تنظيف عميق لمساحة كبيرة</option>
+                            <option value="جلي وتلميع رخام بالألماس">جلي وتلميع رخام بالألماس</option>
+                            <option value="تنظيف واجهات زجاجية">تنظيف واجهات زجاجية</option>
+                            <option value="خدمة أخرى">أخرى</option>
                         </select>
                     </div>
 
                     <div class="form-group">
-                        <label for="message">تفاصيل إضافية</label>
-                        <textarea id="message" name="message" rows="4" placeholder="اذكر نوع العقار، المحافظة أو المنطقة، والمساحة التقريبية..."></textarea>
+                        <label for="message">تفاصيل إضافية (اختياري)</label>
+                        <textarea id="message" name="message" rows="4" maxlength="1200" placeholder="اذكر نوع العقار، المساحة التقريبية بالمتر، والموعد المفضل للمعاينة..."></textarea>
                     </div>
 
                     <button type="submit">إرسال طلب المعاينة</button>
+                    <p class="privacy-note">
+                        تُستخدم بياناتك فقط للتواصل معك بشأن طلب المعاينة، وتخضع لـ
+                        <a href="/privacy.html">سياسة الخصوصية</a>.
+                    </p>
                 </form>
             </section>
         </div>
 
-        <!-- Lazy Load Map Section -->
+        <section class="social-proof-section">
+            <h2>شاهد سابقة أعمالنا على يوتيوب قبل الحجز</h2>
+            <p class="lead-text">
+                نوثّق خطوات التنظيف العميق، تجهيز الفيلات بعد التشطيب، وجلي الرخام من مواقع العمل الفعلية على قناتنا الرسمية.
+            </p>
+            <div class="proof-grid">
+                <div class="proof-card">
+                    <div>
+                        <h3>قناة الحبيب كلين الرسمية (@Elhbeb)</h3>
+                        <p>فيديوهات قصيرة ولقطات ميدانية لأعمال التنظيف الفندقي وجلي الرخام وتجهيز العقارات قبل السكن.</p>
+                    </div>
+                    <a href="https://www.youtube.com/@Elhbeb" target="_blank" rel="noopener noreferrer" class="proof-link">
+                        زيارة قناة اليوتيوب
+                    </a>
+                </div>
+                <div class="proof-card">
+                    <div>
+                        <h3>تنظيف عميق وتأسيس القصور والفلل بعد التشطيب</h3>
+                        <p>مقطع ميداني يوضّح أسلوب عمل الفريق في تنظيف التكييفات، الزجاج، الأبواب، والأثاث بمعايير منظمة.</p>
+                    </div>
+                    <a href="https://www.youtube.com/shorts/38vRC5C4PUU" target="_blank" rel="noopener noreferrer" class="proof-link">
+                        مشاهدة الفيديو القصير
+                    </a>
+                </div>
+            </div>
+        </section>
+
         <section class="map-section">
-            <h2>📍 موقعنا</h2>
-            <p>
-                نخدم كافة المحافظات والمناطق الراقية، ويمكن تنسيق المعاينة حسب طبيعة الموقع ونوع الخدمة المطلوبة في أسرع وقت.
+            <h2>موقعنا على الخريطة</h2>
+            <p class="lead-text">
+                المقر الرئيسي في المعادي، مع فرق تنفيذ تغطي القاهرة الكبرى والمدن الجديدة ويمكن التنسيق للمشروعات الكبرى بالمحافظات.
             </p>
             <div class="map-shell" id="map-shell">
                 <div class="map-placeholder" id="map-placeholder">
                     <div>
                         <strong>موقع الحبيب كلين على خرائط جوجل</strong>
-                        <p style="margin-bottom:14px;">يتم تأجيل تحميل الخريطة تلقائياً للحفاظ على سرعة تصفحك للنموذج.</p>
-                        <button type="button" class="btn-direct call-bg" id="load-map-btn" style="min-width: unset; padding: 10px 20px;">عرض الخريطة الآن</button>
+                        <p style="margin:0 0 14px;">يتم تحميل الخريطة عند التمرير إليها أو عند الضغط للحفاظ على سرعة الصفحة.</p>
+                        <div class="cta-row">
+                            <button type="button" class="btn-direct call-bg" id="load-map-btn" style="min-width:unset; padding:10px 20px;">عرض الخريطة الآن</button>
+                            <a href="https://share.google/jN7kuor7QzJVDD6RZ" target="_blank" rel="noopener noreferrer" class="btn-direct whatsapp-bg" style="min-width:unset; padding:10px 20px;">فتح في خرائط جوجل</a>
+                        </div>
                     </div>
                 </div>
                 <iframe
                     id="lazy-map"
                     class="map-frame"
-                    title="موقع شركة الحبيب كلين على الخريطة"
+                    title="موقع شركة الحبيب كلين على خرائط جوجل"
                     data-src="https://www.google.com/maps?q=Habib%20clean&z=16&output=embed"
-                    loading="lazy"
                     referrerpolicy="no-referrer-when-downgrade"
                     allowfullscreen
                     hidden
@@ -795,131 +1082,184 @@
             </div>
         </section>
 
-        <!-- AI & User Optimized FAQ -->
         <section class="faq-section">
             <h2>أسئلة شائعة قبل التواصل</h2>
 
-            <div class="faq-item">
-                <strong>ما أفضل طريقة للحجز؟</strong>
-                <p>الواتساب مناسب جدًا إذا كنت تريد إرسال تفاصيل ومساحة وموقع العقار بسرعة، والاتصال مناسب إذا كنت تريد مناقشة وتأكيداً فورياً.</p>
-            </div>
+            <details class="faq-item">
+                <summary>ما أسرع طريقة لحجز معاينة أو معرفة التكلفة المبدئية؟</summary>
+                <p>إرسال صور أو فيديو قصير للموقع عبر واتساب على <span class="phone-ltr">01016961497</span> يسرّع تقدير السعر، بينما الاتصال المباشر مناسب لتأكيد الموعد الفوري.</p>
+            </details>
 
-            <div class="faq-item">
-                <strong>هل هذه الصفحة مخصصة لخدمات ما بعد التشطيب فقط؟</strong>
-                <p>نعم، نركز هنا بشكل أساسي على طلبات تنظيف الفيلات، القصور، والمساحات الكبيرة بعد التشطيب أو إعادة تأهيل الفيلات المغلقة.</p>
-            </div>
+            <details class="faq-item">
+                <summary>ما المناطق التي تغطيها فرق الحبيب كلين؟</summary>
+                <p>نغطي القاهرة الكبرى والمدن الجديدة (المعادي، التجمع الخامس، القاهرة الجديدة، مدينتي، الشروق، العاصمة الإدارية، الشيخ زايد، و6 أكتوبر)، ويتم التنسيق للمساحات والمشروعات الكبرى خارج القاهرة حسب حجم العمل.</p>
+            </details>
 
-            <div class="faq-item">
-                <strong>هل يمكن حجز معاينة لفيلا خارج القاهرة؟</strong>
-                <p>بالتأكيد، تغطيتنا تشمل القاهرة الكبرى والمدن والمحافظات المجاورة. يرجى توضيح موقع العقار (سواء كان في التجمع، زايد، مدينتي، أو العاصمة الإدارية) لترتيب الفريق المناسب.</p>
-            </div>
+            <details class="faq-item">
+                <summary>هل تقدمون خدمات التنظيف بعد التشطيب وجلي الرخام معاً؟</summary>
+                <p>نعم، يمكن تنفيذ باقة تنظيف ما بعد التشطيب وتنظيف الواجهات الزجاجية وجلي وتلميع الرخام بالألماس ضمن خطة عمل موحدة حسب حالة العقار.</p>
+            </details>
         </section>
 
         <div class="back-link">
-            <a href="index.html">العودة إلى الصفحة الرئيسية</a>
+            <a href="/">العودة إلى الصفحة الرئيسية</a>
         </div>
     </main>
 
     <footer>
-        <div style="margin-bottom:10px;">
-            <span style="font-family:Georgia,'Times New Roman',serif; font-size:1.2rem; color:var(--gold-accent); letter-spacing:2px;">HABIB CLEAN</span>
+        <div style="margin-bottom:8px;">
+            <span style="font-family:Georgia,'Times New Roman',serif; font-size:1.15rem; color:var(--gold-accent); letter-spacing:2px;">HABIB CLEAN</span>
         </div>
-        © 2026 جميع الحقوق محفوظة | أفضل شركة تنظيف منازل |
-        <a href="privacy.html" style="color:var(--gold-accent); text-decoration:underline; margin-right:10px;">سياسة الخصوصية</a>
+        <div>© 2026 الحبيب كلين (Habib Clean) — جميع الحقوق محفوظة</div>
+        <div class="footer-links">
+            <a href="/services.html">الخدمات</a>
+            <a href="/privacy.html">سياسة الخصوصية</a>
+            <a href="https://www.youtube.com/@Elhbeb" target="_blank" rel="noopener noreferrer">يوتيوب</a>
+            <a href="https://www.facebook.com/p/Habib-Clean-61559076547205/" target="_blank" rel="noopener noreferrer">فيسبوك</a>
+        </div>
     </footer>
 
-    <a id="whatsapp-fixed" href="thankyou-whatsapp.html">واتساب VIP</a>
+    <a id="whatsapp-fixed"
+       href="https://wa.me/201016961497?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A7%D9%84%D8%AD%D8%A8%D9%8A%D8%A8%20%D9%83%D9%84%D9%8A%D9%86%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%AC%D8%B2%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9."
+       target="_blank" rel="noopener noreferrer"
+       data-track="whatsapp_click" data-placement="floating_btn"
+       aria-label="تواصل عبر واتساب">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.88 11.88 0 005.73 1.46h.01c6.55 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.85 9.85 0 01-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 012.9 7c0 5.45-4.44 9.89-9.89 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+        </svg>
+        <span>واتساب</span>
+    </a>
 
     <div id="floating-call-btn">
-        <a href="call-thanks.html" aria-label="زر الاتصال السريع">
-            <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+        <a href="tel:+201016961497"
+           data-track="call_click" data-placement="floating_btn"
+           aria-label="اتصال مباشر على 01016961497">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
             </svg>
         </a>
     </div>
 
     <script>
-        function getParam(paramName) {
-            var url = new URL(window.location.href);
-            return url.searchParams.get(paramName);
-        }
-
-        function loadGoogleMap() {
-            var iframe = document.getElementById("lazy-map");
-            var placeholder = document.getElementById("map-placeholder");
-
-            if (!iframe || iframe.dataset.loaded === "true") return;
-
-            iframe.src = iframe.dataset.src;
-            iframe.hidden = false;
-            iframe.dataset.loaded = "true";
-
-            if (placeholder) {
-                placeholder.style.display = "none";
-            }
-        }
-
-        function setupLazyMap() {
-            var mapShell = document.getElementById("map-shell");
-            var loadMapBtn = document.getElementById("load-map-btn");
-
-            if (loadMapBtn) {
-                loadMapBtn.addEventListener("click", loadGoogleMap);
-            }
-
-            if (!mapShell) return;
-
-            if ("IntersectionObserver" in window) {
-                var observer = new IntersectionObserver(function(entries) {
-                    entries.forEach(function(entry) {
-                        if (entry.isIntersecting) {
-                            loadGoogleMap();
-                            observer.disconnect();
-                        }
-                    });
-                }, {
-                    rootMargin: "250px 0px"
-                });
-
-                observer.observe(mapShell);
-            }
-        }
-
-        document.addEventListener("DOMContentLoaded", function () {
-            setupLazyMap();
-
-            try {
-                var gclid = getParam("gclid");
-
-                if (gclid) {
-                    sessionStorage.setItem("gclid_val", gclid);
-                } else {
-                    gclid = sessionStorage.getItem("gclid_val");
+        (function() {
+            function getParam(name) {
+                try {
+                    return new URL(window.location.href).searchParams.get(name);
+                } catch (e) {
+                    return null;
                 }
+            }
+
+            function loadGoogleMap() {
+                var iframe = document.getElementById("lazy-map");
+                var placeholder = document.getElementById("map-placeholder");
+                if (!iframe || iframe.dataset.loaded === "true") return;
+                iframe.src = iframe.dataset.src;
+                iframe.hidden = false;
+                iframe.dataset.loaded = "true";
+                if (placeholder) placeholder.style.display = "none";
+            }
+
+            function setupLazyMap() {
+                var mapShell = document.getElementById("map-shell");
+                var loadMapBtn = document.getElementById("load-map-btn");
+                if (loadMapBtn) loadMapBtn.addEventListener("click", loadGoogleMap);
+                if (!mapShell) return;
+                if ("IntersectionObserver" in window) {
+                    var observer = new IntersectionObserver(function(entries) {
+                        entries.forEach(function(entry) {
+                            if (entry.isIntersecting) {
+                                loadGoogleMap();
+                                observer.disconnect();
+                            }
+                        });
+                    }, { rootMargin: "250px 0px" });
+                    observer.observe(mapShell);
+                }
+            }
+
+            document.addEventListener("DOMContentLoaded", function() {
+                setupLazyMap();
 
                 window.dataLayer = window.dataLayer || [];
+                var gclid = "";
+
+                try {
+                    gclid = getParam("gclid") || "";
+                    if (gclid) {
+                        sessionStorage.setItem("gclid_val", gclid);
+                    } else {
+                        gclid = sessionStorage.getItem("gclid_val") || "";
+                    }
+                } catch (e) {}
+
+                var gclidInput = document.getElementById("form-gclid");
+                if (gclidInput && gclid) gclidInput.value = gclid;
+
                 window.dataLayer.push({
                     event: "gclid_captured",
-                    gclid: gclid || ""
+                    gclid: gclid
                 });
 
-                var queryParams = gclid ? "?gclid=" + encodeURIComponent(gclid) : "";
-                var baseUrl = window.location.origin;
+                // Show confirmation banner once when redirected back from FormSubmit
+                if (getParam("submitted") === "1") {
+                    var banner = document.getElementById("submit-success-banner");
+                    if (banner) banner.classList.add("is-visible");
+                    try {
+                        if (!sessionStorage.getItem("contact_form_tracked")) {
+                            sessionStorage.setItem("contact_form_tracked", "1");
+                            window.dataLayer.push({
+                                event: "form_submit_success",
+                                gclid: gclid
+                            });
+                            if (typeof window.fbq === "function") {
+                                window.fbq("track", "Lead");
+                            }
+                        }
+                        var cleanUrl = window.location.pathname;
+                        window.history.replaceState({}, document.title, cleanUrl);
+                    } catch (e) {}
+                }
 
-                var callButtons = document.querySelectorAll('a[href*="call-thanks.html"]');
-                callButtons.forEach(function (btn) {
-                    btn.href = baseUrl + "/call-thanks.html" + queryParams;
+                // Track direct call & WhatsApp link clicks cleanly without intermediate redirect pages
+                document.querySelectorAll("[data-track]").forEach(function(el) {
+                    el.addEventListener("click", function() {
+                        var eventName = el.getAttribute("data-track");
+                        var placement = el.getAttribute("data-placement") || "unknown";
+                        window.dataLayer.push({
+                            event: eventName,
+                            placement: placement,
+                            gclid: gclid
+                        });
+                        if (typeof window.fbq === "function") {
+                            window.fbq("track", "Contact", { content_name: eventName });
+                        }
+                    });
                 });
 
-                var whatsappButtons = document.querySelectorAll('a[href*="thankyou-whatsapp.html"]');
-                whatsappButtons.forEach(function (btn) {
-                    btn.href = baseUrl + "/thankyou-whatsapp.html" + queryParams;
-                });
-
-            } catch (e) {
-                console.log("Tracking Error:", e);
-            }
-        });
+                // Copy phone number button
+                var copyBtn = document.getElementById("copy-phone-btn");
+                if (copyBtn) {
+                    copyBtn.addEventListener("click", function() {
+                        var phone = "01016961497";
+                        function markCopied() {
+                            copyBtn.textContent = "تم النسخ ✓";
+                            setTimeout(function() { copyBtn.textContent = "نسخ الرقم"; }, 2200);
+                        }
+                        if (navigator.clipboard && navigator.clipboard.writeText) {
+                            navigator.clipboard.writeText(phone).then(markCopied).catch(function() {});
+                        } else {
+                            var tmp = document.createElement("textarea");
+                            tmp.value = phone;
+                            document.body.appendChild(tmp);
+                            tmp.select();
+                            try { document.execCommand("copy"); markCopied(); } catch (e) {}
+                            document.body.removeChild(tmp);
+                        }
+                    });
+                }
+            });
+        })();
     </script>
 </body>
 </html>
