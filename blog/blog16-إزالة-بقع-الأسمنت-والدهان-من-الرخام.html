@@ -23,11 +23,6 @@
     <meta name="author" content="محمود السيد - Habib Clean">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
-    <meta name="geo.region" content="EG-C">
-    <meta name="geo.placename" content="Cairo, New Cairo, Sheikh Zayed">
-    <meta name="geo.position" content="29.9602;31.2769">
-    <meta name="ICBM" content="29.9602, 31.2769">
-
     <link rel="canonical" href="https://habib-clean.com/blog/blog16-إزالة-بقع-الأسمنت-والدهان-من-الرخام.html">
 
     <!-- Open Graph / Social -->
@@ -45,7 +40,7 @@
     <meta name="twitter:description" content="لا تستخدم ماء النار! بروتوكول عملي لإزالة الأسمنت الأبيض والدهانات والسيليكون من الرخام وحمايته بعد التشطيب.">
     <meta name="twitter:image" content="https://habib-clean.com/file_00000000dda461fdaee166e6e4076454.png">
 
-    <!-- JSON-LD Entity Graph (Policy-Compliant: Deprecated HowTo & FAQPage Removed, Zero Self-Serving Ratings) -->
+    <!-- JSON-LD Entity Graph (Final 2026/2027 Standards: No HowTo, No FAQPage, No Self-Serving Ratings, Valid VideoObject) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -54,6 +49,7 @@
           "@type": ["LocalBusiness", "CleaningService"],
           "@id": "https://habib-clean.com/#organization",
           "name": "Habib Clean",
+          "alternateName": ["الحبيب كلين", "Elhabib Clean", "Habib Marble"],
           "url": "https://habib-clean.com/",
           "logo": "https://habib-clean.com/logo.png",
           "image": "https://habib-clean.com/file_00000000dda461fdaee166e6e4076454.png",
@@ -110,11 +106,11 @@
           ]
         },
         {
-          "@type": "TechArticle",
+          "@type": "BlogPosting",
           "@id": "https://habib-clean.com/blog/blog16-إزالة-بقع-الأسمنت-والدهان-من-الرخام.html#article",
           "isPartOf": { "@id": "https://habib-clean.com/blog/blog16-إزالة-بقع-الأسمنت-والدهان-من-الرخام.html" },
-          "headline": "تنظيف وإزالة بقع الأسمنت والدهان والسيليكون من الرخام الطبيعي بدون خدش",
-          "description": "دليل عملي لتنظيف الرخام من الأسمنت الأبيض والأسود وبقع الدهان والسيليكون بعد التشطيب دون ماء نار أو خدش، مع أسعار الجلي بالألماس لعام 2027.",
+          "headline": "تنظيف وإزالة بقع الأسمنت والدهان من الرخام الطبيعي بدون خدش أو ماء نار",
+          "description": "دليل عملي لتنظيف الرخام من الأسمنت الأبيض والأسود وبقع الدهان والسيليكون بعد التشطيب دون ماء نار أو خدش، مع أسعار الجلي بالألماس (45–75 ج.م/م²) لعام 2027.",
           "image": "https://habib-clean.com/file_00000000dda461fdaee166e6e4076454.png",
           "inLanguage": "ar-EG",
           "author": { "@id": "https://habib-clean.com/#founder" },
@@ -125,13 +121,14 @@
         },
         {
           "@type": "VideoObject",
+          "@id": "https://habib-clean.com/blog/blog16-إزالة-بقع-الأسمنت-والدهان-من-الرخام.html#video",
           "name": "شركة الحبيب كلين لخدمات التنظيف الفاخر بعد التشطيب وجلي الرخام في القاهرة والمعادي والتجمع",
           "description": "جولة ميدانية بعد التشطيب لتوثيق حالة الأرضيات وبقايا الدهانات والأتربة قبل تنفيذ بروتوكول التنظيف وجلي الرخام مع Habib Clean.",
           "thumbnailUrl": "https://img.youtube.com/vi/wJmtYfJFEFk/hqdefault.jpg",
           "uploadDate": "2026-05-24T12:00:00+02:00",
           "duration": "PT3M1S",
           "embedUrl": "https://www.youtube-nocookie.com/embed/wJmtYfJFEFk",
-          "contentUrl": "https://www.youtube.com/watch?v=wJmtYfJFEFk"
+          "creator": { "@id": "https://habib-clean.com/#organization" }
         }
       ]
     }
@@ -272,7 +269,7 @@
             border-radius: 12px;
         }
 
-        /* Visible Entity & Authority Strip (No Hidden Text) */
+        /* Visible Entity & Authority Strip */
         .authority-strip {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
@@ -358,6 +355,7 @@
             margin: 44px 0 18px;
             font-weight: 800;
             border-bottom: 2px solid var(--light-bg);
+            scroll-margin-top: 20px;
         }
         h3 { color: var(--primary-dark); font-size: 1.15rem; font-weight: 800; margin: 22px 0 10px; }
 
@@ -375,12 +373,11 @@
             display: block;
         }
 
-        /* Snippet Bait */
+        /* Snippet Bait (Fixed Gold Right Border Order) */
         .snippet-bait {
             background: #fdfbf7;
-            border-right: 5px solid var(--gold-accent);
             border: 1px solid #efe4cf;
-            border-right-width: 5px;
+            border-right: 5px solid var(--gold-accent);
             padding: 22px 24px;
             margin-bottom: 32px;
             border-radius: 8px;
@@ -390,10 +387,12 @@
         .snippet-bait strong.lead-q { color: var(--primary-dark); font-size: 1.18rem; display: block; margin-bottom: 8px; }
 
         /* Tables */
+        .table-scroll-hint { display: none; font-size: 0.84rem; color: #64748b; margin: 0 0 6px; font-weight: 700; }
         .table-responsive {
             width: 100%;
             overflow-x: auto;
-            margin: 24px 0 32px;
+            -webkit-overflow-scrolling: touch;
+            margin: 10px 0 32px;
             border-radius: 10px;
             box-shadow: 0 5px 20px rgba(0,0,0,0.04);
             border: 1px solid #e5e7eb;
@@ -435,6 +434,7 @@
             border-radius: 12px;
             padding: 26px;
             margin: 34px 0;
+            scroll-margin-top: 20px;
         }
         .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 16px; }
         .calc-field label { display: block; font-weight: 800; color: var(--primary-dark); margin-bottom: 8px; font-size: 0.96rem; }
@@ -557,7 +557,7 @@
         .omni-grid a::before { content: "🔗"; font-size: 12px; margin-left: 7px; opacity: 0.6; }
 
         /* FAQ */
-        .faq-section { background: var(--light-bg); padding: 28px 26px; border-radius: 10px; margin-top: 42px; border: 1px solid #e5e7eb; }
+        .faq-section { background: var(--light-bg); padding: 28px 26px; border-radius: 10px; margin-top: 42px; border: 1px solid #e5e7eb; scroll-margin-top: 20px; }
         .faq-item { margin-bottom: 22px; padding-right: 14px; border-right: 4px solid var(--gold-accent); }
         .faq-item:last-child { margin-bottom: 0; }
         .faq-item h3 { margin: 0 0 8px; color: var(--primary-dark); font-size: 1.08rem; font-weight: 800; }
@@ -643,6 +643,7 @@
         }
         footer strong.brand-wordmark { color: #f3d28f; font-size: 1.5rem; font-weight: 900; letter-spacing: 2px; display: block; margin-bottom: 10px; }
         footer p { color: #cbd5e1; margin: 6px 0; font-size: 0.94rem; }
+        footer a { color: #f3d28f; text-decoration: underline; text-underline-offset: 4px; font-weight: 700; }
 
         @media (max-width: 768px) {
             body { padding-bottom: 96px; }
@@ -650,6 +651,7 @@
             .quick-jump-bar { margin: -18px 12px 0; justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; }
             article { padding: 22px 15px; margin: 16px 10px 44px; }
             .hero-action-card { padding: 20px; }
+            .table-scroll-hint { display: block; }
             .btn-instant-quote, .btn-whatsapp-cta { width: 100%; text-align: center; }
             .calc-result-box { flex-direction: column; text-align: center; }
             .contact-container {
@@ -669,7 +671,7 @@
 </head>
 
 <body>
-    <div class="progress-container"><div class="progress-bar" id="myBar"></div></div>
+    <div class="progress-container" aria-hidden="true"><div class="progress-bar" id="myBar"></div></div>
 
     <!-- Breadcrumb Navigation -->
     <nav aria-label="breadcrumb" class="visual-breadcrumb">
@@ -682,7 +684,7 @@
         <div class="eeat-badge">💎 إشراف فني مباشر: م. محمود السيد | تقييم 4.6 ⭐ (156 مراجعة على خرائط جوجل)</div>
         <h1>تنظيف وإزالة بقع الأسمنت والدهان من الرخام الطبيعي بدون خدش أو ماء نار</h1>
         <p>بروتوكول عملي للتخلص من الأسمنت الأبيض والأسود، رذاذ الدهانات، والسيليكون بعد التشطيب مع حماية مسام الحجر</p>
-        <div class="header-meta">آخر تحديث للأسعار والإرشادات: ديسمبر 2026 (دليل 2027) | القاهرة الكبرى والجيزة</div>
+        <div class="header-meta">نُشر: <time datetime="2026-07-28">28 يوليو 2026</time> | آخر تحديث: <time datetime="2026-12-29">29 ديسمبر 2026</time> (دليل 2027) | القاهرة الكبرى والجيزة</div>
     </header>
 
     <!-- Quick Jump Bar -->
@@ -692,6 +694,7 @@
         <a href="#danger">تحذير ماء النار</a>
         <a href="#paint">الدهان والسيليكون</a>
         <a href="#protection">العزل والحماية</a>
+        <a href="#comparison">المقارنة</a>
         <a href="#calculator">حاسبة التكلفة</a>
         <a href="#faq">الأسئلة الشائعة</a>
     </nav>
@@ -734,6 +737,7 @@
             <h2 id="solutions-table">جدول إزالة بقع الرخام بعد التشطيب والأسعار الاسترشادية (2027)</h2>
             <p>يُلخّص الجدول التالي أسلوب <a href="../index.html" class="seo-anchor">Habib Clean</a> المعتمد للتعامل مع بقع المقاولات على الرخام الطبيعي مع تجنب الأخطاء التي تطفي لمعته:</p>
 
+            <p class="table-scroll-hint">← اسحب الجدول يميناً ويساراً لعرض جميع الأعمدة</p>
             <div class="table-responsive">
                 <table class="solution-table">
                     <thead>
@@ -803,7 +807,7 @@
 
             <img src="https://habib-clean.com/file_00000000dda461fdaee166e6e4076454.png" alt="تنظيف وإزالة بقع الأسمنت الأبيض والأسود والدهانات من أرضيات الرخام بعد التشطيب" class="featured-image" loading="lazy" decoding="async">
 
-            <p>عند انتهاء أعمال المقاولات، يكون الرخام الطبيعي أكثر الأسطح عرضة للضرر بسبب بقايا الأسمنت والجبس والدهان. وللحصول على نتيجة متكاملة لكل أركان العقار قبل الفرش، ننصح بالاطلاع أيضاً على <a href="blog1-تنظيف-بعد-التشطيب.html" class="seo-anchor">بروتوكول تنظيف الفيلات والشقق بعد التشطيب</a>، وعلى دليل <a href="cleaning-marble-after-construction.html" class="seo-anchor">تنظيف الرخام بعد المقاولات</a> لمعرفة مراحل التسليم الكاملة.</p>
+            <p>عند انتهاء أعمال المقاولات، يكون الرخام الطبيعي أكثر الأسطح عرضة للضرر بسبب بقايا الأسمنت والجبس والدهان. وللحصول على نتيجة متكاملة لكل أركان العقار قبل الفرش، ننصح بالاطلاع أيضاً على <a href="blog1-تنظيف-بعد-التشطيب.html" class="seo-anchor">بروتوكول تنظيف الفيلات والشقق بعد التشطيب</a>، وعلى دليل <a href="cleaning-marble-after-construction.html" class="seo-anchor">تنظيف وجلي الرخام بعد المقاولات</a> لمعرفة مراحل التسليم الكاملة.</p>
 
             <!-- YouTube Facade -->
             <div class="yt-facade" data-vid="wJmtYfJFEFk" aria-label="تشغيل فيديو جولة ما بعد التشطيب من Habib Clean">
@@ -838,10 +842,11 @@
 
             <h2 id="protection">الجلي بالألماس والحماية بسيلر Tenax Proseal بعد التنظيف</h2>
             <p>إذا تغلغلت البقع في المسام أو تعرضت الأرضية لحرق كيميائي سابق أو تفاوت في منسوب البلاط (تسنين)، فالحل الجذري هو <a href="../habib-marble-master.html" class="seo-anchor">قسم جلي وتلميع الرخام بالألماس VIP</a>، وتقدر تراجع أيضاً <a href="blog13-جلي-وتلميع-الرخام-بالألماس.html" class="seo-anchor">تفاصيل وأسعار جلي وتلميع الرخام 2027</a> ومقارنة <a href="blog14-الفرق-بين-تلميع-الرخام-والجلي-الشامل.html" class="seo-anchor">الفرق بين الجلي الشامل والتلميع العادي</a>.</p>
-            <p>ولحماية الرخام بعد إزالة البقع أو الانتهاء من الجلي والكريستال، يُطبّق سيلر متغلغل مثل <strong>Tenax Proseal</strong> الإيطالي؛ وهو منتج شفاف قائم على المذيب لا يشكّل طبقة سطحية ولا يغيّر لون الحجر الطبيعي ويسمح له بالتنفس، مع مقاومة عالية لتشرب المياه والزيوت وبقع القهوة. يغطي اللتر الواحد في المتوسط <strong>20 – 30 م²</strong> حسب مسامية الحجر، وتكتمل الحماية بعد <strong>24 ساعة</strong> من التطبيق على سطح نظيف وجاف تماماً.</p>
+            <p>ولحماية الرخام بعد إزالة البقع أو الانتهاء من الجلي والكريستال، يُطبّق سيلر متغلغل مثل <strong>Tenax Proseal</strong> الإيطالي؛ وهو منتج شفاف قائم على المذيب لا يشكّل طبقة سطحية ولا يغيّر لون الحجر الطبيعي ويسمح له بالتنفس، مع مقاومة عالية لتشرب المياه والزيوت وبقع القهوة. يغطي اللتر الواحد في المتوسط <strong>20 – 30 م²</strong> حسب مسامية الحجر، و<strong>لا يُمشي على الأرضية المعالجة خلال أول 4 إلى 6 ساعات</strong>، بينما تكتمل الحماية بعد <strong>24 ساعة</strong> من التطبيق على سطح نظيف وجاف تماماً.</p>
 
             <!-- Comparison Table -->
             <h2 id="comparison">مقارنة سريعة: بروتوكول Habib Clean مقابل العمالة العشوائية</h2>
+            <p class="table-scroll-hint">← اسحب الجدول يميناً ويساراً لعرض جميع الأعمدة</p>
             <div class="table-responsive">
                 <table class="solution-table">
                     <thead>
@@ -884,9 +889,9 @@
                     <div class="calc-field">
                         <label for="marbleType">1. نوع الرخام / مستوى المعالجة</label>
                         <select id="marbleType">
-                            <option value="55">رخام محلي (جلالة / صني / تريستا) — متوسط 55 ج.م/م²</option>
-                            <option value="65">رخام مستورد (كرارا / إمبرادور / كريما) — متوسط 65 ج.م/م²</option>
-                            <option value="75">ترميم عميق وعلاج حروق ماء نار وأسمنت متغلغل — 75 ج.م/م²</option>
+                            <option value="55">رخام محلي (جلالة / صني / تريستا) — متوسط 55 ج.م/م² (النطاق 45–65)</option>
+                            <option value="65">رخام مستورد (كرارا / إمبرادور / كريما) — متوسط 65 ج.م/م² (النطاق 55–75)</option>
+                            <option value="75">ترميم عميق وعلاج حروق ماء نار وأسمنت متغلغل — 75 ج.م/م² (النطاق 60–75)</option>
                         </select>
                     </div>
                     <div class="calc-field">
@@ -913,20 +918,23 @@
                 <strong>ملاحظة قبل التواصل:</strong> ننفذ أعمال معالجة وجلي الرخام للفيلات، القصور، الشقق الكبيرة، والمقرات الإدارية داخل القاهرة الكبرى والجيزة والمدن الجديدة. لتحديد السعر الأدق، أرسل عبر واتساب صور البقع، نوع الرخام إن كان معروفاً (ولمعرفة نوع رخامك راجع <a href="blog18-أنواع-الرخام-وطرق-العناية-به.html" class="seo-anchor">دليل أنواع الرخام في مصر</a>)، والمساحة التقريبية بالمتر المربع.
             </div>
 
-            <!-- Spiderweb Internal Silo -->
+            <!-- Complete Omni-Spiderweb Internal Silo -->
             <section class="omni-spiderweb">
-                <h3>🌐 شبكة أدلة الرخام والتنظيف بعد التشطيب</h3>
+                <h3>🌐 شبكة أدلة الرخام وقطاعات Habib Clean الأساسية</h3>
                 <div class="omni-grid">
                     <a href="../index.html">الصفحة الرئيسية — Habib Clean</a>
+                    <a href="../services.html">دليل الخدمات المتكاملة</a>
                     <a href="../habib-marble-master.html">قسم جلي وتلميع الرخام VIP</a>
+                    <a href="../glass-facade-cleaning.html">تنظيف الواجهات الزجاجية والكلادينج</a>
+                    <a href="../blog.html">أرشيف المدونة الهندسية</a>
                     <a href="cleaning-marble-after-construction.html">تنظيف وجلي الرخام بعد التشطيب</a>
                     <a href="blog13-جلي-وتلميع-الرخام-بالألماس.html">أسعار جلي الرخام بالألماس 2027</a>
                     <a href="blog14-الفرق-بين-تلميع-الرخام-والجلي-الشامل.html">الفرق بين الجلي الشامل والتلميع</a>
                     <a href="blog17-معالجة-بهتان-رخام-المطابخ-والحمامات.html">معالجة بهتان رخام المطابخ والحمامات</a>
                     <a href="blog18-أنواع-الرخام-وطرق-العناية-به.html">دليل أنواع الرخام وطرق العناية</a>
                     <a href="blog1-تنظيف-بعد-التشطيب.html">بروتوكول تنظيف ما بعد التشطيب 2027</a>
-                    <a href="blog80-cairo-greater-new-cairo-master-hub.html">الموسوعة المركزية للخدمات</a>
-                    <a href="../services.html">دليل الخدمات المتكاملة</a>
+                    <a href="blog40-الموسوعة-الشاملة-لإدارة-القصور.html">موسوعة تأسيس وإدارة القصور</a>
+                    <a href="blog80-cairo-greater-new-cairo-master-hub.html">الموسوعة المركزية لخدمات القاهرة</a>
                 </div>
             </section>
 
@@ -943,7 +951,7 @@
                 </div>
                 <div class="faq-item">
                     <h3>كم تبلغ تكلفة جلي الرخام وإزالة بقع التشطيب بالمتر في مصر (2027)؟</h3>
-                    <p>تتراوح أسعار الجلي بالألماس والكريستال الإسباني بين 45 و65 ج.م/م² للرخام المحلي، وبين 55 و75 ج.م/م² للرخام المستورد أو علاج حروق ماء النار والتلف العميق، وتُضاف طبقة العزل المائي والزيتي اختيارياً بسعر 15–25 ج.م/م² حسب المسامية.</p>
+                    <p>تتراوح أسعار الجلي بالألماس والكريستال الإسباني بين 45 و65 ج.م/م² للرخام المحلي، وبين 55 و75 ج.م/م² للرخام المستورد، و60 إلى 75 ج.م/م² لعلاج حروق ماء النار والترميم العميق، وتُضاف طبقة العزل المائي والزيتي اختيارياً بسعر 15–25 ج.م/م² حسب المسامية.</p>
                 </div>
                 <div class="faq-item">
                     <h3>كيف تُزال بقع السيليكون والمعجون والدهان بدون خدش؟</h3>
@@ -969,8 +977,8 @@
 
     <footer>
         <strong class="brand-wordmark">HABIB CLEAN</strong>
-        <p>المقر الرئيسي: 105 شارع وادي النيل، المعادي — القاهرة | هاتف / واتساب: 01016961497</p>
-        <p>نخدم القاهرة، الجيزة، التجمع الخامس، مدينتي، الشيخ زايد، و6 أكتوبر</p>
+        <p>المقر الرئيسي: 105 شارع وادي النيل، المعادي — القاهرة | <a href="https://share.google/umb4679rea0EcsZk0" target="_blank" rel="noopener">موقع الشركة على خرائط جوجل</a></p>
+        <p>هاتف / واتساب: 01016961497 | نخدم القاهرة، الجيزة، التجمع الخامس، مدينتي، الشيخ زايد، و6 أكتوبر</p>
         <p>© 2026 – 2027 جميع الحقوق محفوظة لشركة Habib Clean</p>
     </footer>
 
@@ -995,7 +1003,7 @@
             document.querySelectorAll(".yt-facade").forEach(function(facade) {
                 facade.addEventListener("click", function() {
                     const vid = this.getAttribute("data-vid");
-                    this.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0&modestbranding=1&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe>`;
+                    this.innerHTML = `<iframe title="شركة الحبيب كلين لخدمات التنظيف الفاخر بعد التشطيب وجلي الرخام" src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0&modestbranding=1&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe>`;
                 });
             });
 
